@@ -1,4 +1,6 @@
-# Requirements
+## Objective
+
+To create a car pooling web app for Practo employees in which users can search for and post seat availability in cars.
 
 ### Must have:
 * User authentication via Google/Facebook login
